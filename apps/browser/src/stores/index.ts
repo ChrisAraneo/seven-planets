@@ -15,6 +15,7 @@ setActivePinia(PINIA);
 
 export { useEffectsStore } from './effects-store';
 export { useGameStore } from './game-store';
+export { useIntentStore } from './intent-store';
 export { type ModalName, useUiStore } from './ui-store';
 export { useUnlocksStore } from './unlocks-store';
 

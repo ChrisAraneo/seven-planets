@@ -21,7 +21,10 @@ const allowUpperCaseObjectKeys = (configs) =>
       ...config,
       rules: {
         ...config.rules,
-        '@typescript-eslint/naming-convention': [...rule, UPPER_CASE_OBJECT_KEY],
+        '@typescript-eslint/naming-convention': [
+          ...rule,
+          UPPER_CASE_OBJECT_KEY,
+        ],
       },
     };
   });
@@ -122,6 +125,16 @@ export default [
           ignoreTypeIndexes: true,
         },
       ],
+    },
+  },
+  {
+    files: ['apps/browser/src/render/**/*.ts'],
+    rules: {
+      '@typescript-eslint/no-magic-numbers': 'off',
+      'max-lines': 'off',
+      'max-lines-per-function': 'off',
+      'max-statements': 'off',
+      complexity: 'off',
     },
   },
   {
